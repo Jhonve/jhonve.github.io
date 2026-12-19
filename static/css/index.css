@@ -2,6 +2,10 @@ body {
   font-family: 'Noto Sans', sans-serif;
 }
 
+/* The project pages use Font Awesome's SVG script, without web fonts. */
+i:is(.fa, .fab, .far, .fas)::before {
+  content: none;
+}
 
 .footer .icon-link {
     font-size: 25px;

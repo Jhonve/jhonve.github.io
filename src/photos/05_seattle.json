@@ -1,0 +1,13 @@
+{
+    "slug": "seattle",
+    "city": "Seattle",
+    "year": 2022,
+    "region": "Washington, USA",
+    "latitude": 47.60621,
+    "longitude": -122.33207,
+    "original": "img/photography/seattle.full.webp",
+    "preview": "img/photography/seattle.webp",
+    "focus": "50% 90%",
+    "alt": "The Space Needle and downtown Seattle with Mount Rainier in the distance",
+    "ratio": "16 / 9"
+}

@@ -4,5 +4,7 @@
     "venue": "IEEE CVPR 2022",
     "arxiv_link": "https://arxiv.org/pdf/2112.09343.pdf",
     "code_link": "https://github.com/Jhonve/ImplicitPCDA",
-    "image": "img/PCDATeaser.png"
+    "image": "img/profile/PCDA.webp",
+    "selected": false,
+    "topics": ["Geometry"]
 }

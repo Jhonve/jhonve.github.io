@@ -2,7 +2,18 @@
     "title": "HairLRM: Strand-based Hair Modeling via Large Reconstruction Models",
     "authors": ["Yuefan Shen*", "Yican Dong*", "Xiufeng Huang", "Zhongtian Zheng", "Youyi Zheng", "Kui Wu"],
     "venue": "ACM SIGGRAPH 2026",
-    "web_link": "https://jhonve.github.io/HairLRM",
+    "web_link": "HairLRM.html",
     "arxiv_link": "https://arxiv.org/abs/2606.15238",
-    "image": "img/HairLRM.jpg"
+    "image": "img/profile/HairLRM.webp",
+    "animation": "img/profile/HairLRM-play.mp4",
+    "selected": true,
+    "topics": ["Hair"],
+    "comparison": {
+        "name": "HairLRM",
+        "before": "Mesh",
+        "after": "Strands",
+        "left": "img/profile/wave-mesh.webp",
+        "right": "img/profile/wave-strands.webp",
+        "layout": "model"
+    }
 }

@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Photography &amp; Footprints · Yuefan Shen</title>
+    <meta name="description" content="Photography &amp; Footprints by Yuefan Shen. Explore the world map, one photograph per city.">
+    <link rel="icon" href="img/mark.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style_v2.css">
+    <script>
+        try {
+            if (localStorage.getItem('theme') === 'dark') document.documentElement.dataset.theme = 'dark';
+        } catch {}
+    </script>
+    <script defer src="js/profile.js"></script>
+    <link rel="stylesheet" href="css/photography.css">
+    <script defer src="js/photography.js"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-21408087-2"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'UA-21408087-2');
+    </script>
+</head>
+<body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="wrap bar">
+            <a class="brand" href="index.html" aria-label="Yuefan Shen, home">
+                <img src="img/mark.svg" width="46" height="44" alt="">
+                <span>Yuefan Shen</span>
+            </a>
+            <nav aria-label="Main">
+                <a href="index.html">About</a>
+                <a href="index.html#publications">Publications</a>
+                <a href="projects.html">Projects</a>
+                <a href="resume.html">CV</a>
+                <a href="photography.html" aria-current="page"><span class="full-label">Photography</span><span class="short-label">Photos</span></a>
+            </nav>
+            <button type="button" class="theme" aria-label="Dark mode" aria-pressed="false" title="Dark mode" hidden>
+                <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 14.1a9 9 0 0 1-11-11 9 9 0 1 0 11 11Z"/></svg><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M19 5l-1.5 1.5m-11 11L5 19"/></svg>
+            </button>
+        </div>
+    </header>
+    <main class="wrap" id="main">
+    <div class="section-head photo-head">
+        <h1>Photography &amp; Footprints</h1>
+        <div class="photo-switch" role="group" aria-label="Photography view" hidden>
+            <button type="button" data-mode="map" aria-pressed="true"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.3" ry="9.5"/><path d="M2.5 12h19"/></svg> Map</button>
+            <button type="button" data-mode="gallery" aria-pressed="false"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="6.5" height="6.5" rx="1"/><rect x="14" y="3.5" width="6.5" height="6.5" rx="1"/><rect x="3.5" y="14" width="6.5" height="6.5" rx="1"/><rect x="14" y="14" width="6.5" height="6.5" rx="1"/></svg> Gallery</button>
+        </div>
+    </div>
+    <section class="album" aria-label="Photographs by city" data-mode="gallery">
+        <div class="basemap" aria-hidden="true">
+            <img src="img/photography/world.svg" alt="" draggable="false">
+            <span class="pacific">Pacific Ocean</span>
+            <span class="atlantic">Atlantic Ocean</span>
+            <span class="indian">Indian Ocean</span>
+        </div>
+        <a class="photograph" href="img/photography/hong-kong.full.webp" data-city="hong-kong"
+            data-map-order="13" data-x="801.65" data-y="190.14"
+            aria-label="View photograph of Hong Kong, China, 2026">
+            <span class="leader" aria-hidden="true"></span>
+            <span class="print">
+                <img src="img/photography/hong-kong.webp" alt="City lights reflected in Victoria Harbour beneath the Hong Kong skyline at night" style="object-position: 50% 50%; --ratio: 4 / 3" draggable="false">
+                <span class="caption">
+                    <strong>Hong Kong</strong>
+                    <span>China · <time datetime="2026">2026</time></span>
+                    <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>
+                </span>
+            </span>
+        </a>
+        <a class="photograph" href="img/photography/lhasa.full.webp" data-city="lhasa"
+            data-map-order="14" data-x="736.14" data-y="166.91"
+            aria-label="View photograph of Lhasa, Xizang, China, 2026">
+            <span class="leader" aria-hidden="true"></span>
+            <span class="print">
+                <img src="img/photography/lhasa.webp" alt="A bird skims a clear mountain lake, its wings reflected in the water" style="object-position: 50% 65%; --ratio: 16 / 9" draggable="false">
+                <span class="caption">
+                    <strong>Lhasa</strong>
+                    <span>Xizang, China · <time datetime="2026">2026</time></span>
+                    <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>
+                </span>
+            </span>
+        </a>
+        <a class="photograph" href="img/photography/seoul.full.webp" data-city="seoul"
+            data-map-order="16" data-x="820.11" data-y="142.0"
+            aria-label="View photograph of Seoul, South Korea, 2026">
+            <span class="leader" aria-hidden="true"></span>
+            <span class="print">
+                <img src="img/photography/seoul.webp" alt="N Seoul Tower framed by shop signs above a busy pedestrian street" style="object-position: 50% 54%; --ratio: 4 / 3" draggable="false">
+                <span class="caption">
+                    <strong>Seoul</strong>
+                    <span>South Korea · <time datetime="2026">2026</time></span>
+                    <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>
+                </span>
+            </span>
+        </a>
+        <a class="photograph" href="img/photography/busan.full.webp" data-city="busan"
+            data-map-order="17" data-x="828.4" data-y="149.74"
+            aria-label="View photograph of Busan, South Korea, 2026">
+            <span class="leader" aria-hidden="true"></span>
+            <span class="print">
+                <img src="img/photography/busan.webp" alt="A person on a rocky shore facing breaking waves and red and white lighthouses in Busan" style="object-position: 50% 50%; --ratio: 4 / 3" draggable="false">
+                <span class="caption">
+                    <strong>Busan</strong>
+                    <span>South Korea · <time datetime="2026">2026</time></span>
+                    <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>
+                </span>
+            </span>
+        </a>
+        <a class="photograph" href="img/photography/chongqing.full.webp" data-city="chongqing"
+            data-map-order="12" data-x="776.29" data-y="167.2"
+            aria-label="View photograph of Chongqing, China, 2025">
+            <span class="leader" aria-hidden="true"></span>
+            <span class="print">
+                <img src="img/photography/chongqing.webp" alt="Illuminated riverboats pass beneath red-lit skyscrapers on the Chongqing waterfront" style="object-position: 50% 50%; --ratio: 4 / 3" draggable="false">
+                <span class="caption">
+                    <strong>Chongqing</strong>
+                    <span>China · <time datetime="2025">2025</time></span>
+                    <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>
+                </span>
+            </span>
+        </a>
+        <a class="photograph" href="img/photography/bangkok.full.webp" data-city="bangkok"
+            data-map-order="18" data-x="769.47" data-y="216.93"
+            aria-label="View photograph of Bangkok, Thailand, 2025">
+            <span class="leader" aria-hidden="true"></span>
+            <span class="print">
+                <img src="img/photography/bangkok.webp" alt="Golden spires and tiled roofs rising above a white palace wall in Bangkok" style="object-position: 50% 50%; --ratio: 4 / 3" draggable="false">
+                <span class="caption">
+                    <strong>Bangkok</strong>
+                    <span>Thailand · <time datetime="2025">2025</time></span>
+                    <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>
+                </span>
+            </span>
+        </a>
+        <a class="photograph" href="img/photography/pattaya.full.webp" data-city="pattaya"
+            data-map-order="19" data-x="770.77" data-y="219.5"
+            aria-label="View photograph of Pattaya, Chon Buri, Thailand, 2025">
+            <span class="leader" aria-hidden="true"></span>
+            <span class="print">
+                <img src="img/photography/pattaya.webp" alt="Boats at anchor below the illuminated Pattaya City sign at dusk" style="object-position: 50% 80%; --ratio: 16 / 9" draggable="false">
+                <span class="caption">
+                    <strong>Pattaya</strong>
+                    <span>Chon Buri, Thailand · <time datetime="2025">2025</time></span>
+                    <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>
+                </span>
+            </span>
+        </a>
+        <a class="photograph" href="img/photography/hangzhou.full.webp" data-city="hangzhou"
+            data-map-order="11" data-x="810.86" data-y="164.89"
+            aria-label="View photograph of Zhejiang University, Hangzhou, Zhejiang, China, 2024">
+            <span class="leader" aria-hidden="true"></span>
+            <span class="print">
+                <img src="img/photography/hangzhou.webp" alt="The setting sun above the trees and sports field at Zhejiang University in Hangzhou" style="object-position: 50% 75%; --ratio: 16 / 9" draggable="false">
+                <span class="caption">
+                    <strong class="landmark">Zhejiang University, Hangzhou</strong>
+                    <span>Zhejiang, China · <time datetime="2024">2024</time></span>
+                    <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>
+                </span>
+            </span>
+        </a>
+        <a class="photograph" href="img/photography/kota-kinabalu.full.webp" data-city="kota-kinabalu"
+            data-map-order="15" data-x="813.46" data-y="241.3"
+            aria-label="View photograph of Kota Kinabalu, Sabah, Malaysia, 2024">
+            <span class="leader" aria-hidden="true"></span>
+            <span class="print">
+                <img src="img/photography/kota-kinabalu.webp" alt="A small boat near an island silhouetted against clouds at sunset off Kota Kinabalu" style="object-position: 50% 68%; --ratio: 16 / 9" draggable="false">
+                <span class="caption">
+                    <strong>Kota Kinabalu</strong>
+                    <span>Sabah, Malaysia · <time datetime="2024">2024</time></span>
+                    <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>
+                </span>
+            </span>
+        </a>
+        <a class="photograph" href="img/photography/singapore.full.webp" data-city="singapore"
+            data-map-order="20" data-x="780.89" data-y="255.96"
+            aria-label="View photograph of Singapore, Marina Bay, 2024">
+            <span class="leader" aria-hidden="true"></span>
+            <span class="print">
+                <img src="img/photography/singapore.webp" alt="The Merlion fountain against the illuminated Singapore skyline at Marina Bay" style="object-position: 50% 50%; --ratio: 4 / 3" draggable="false">
+                <span class="caption">
+                    <strong>Singapore</strong>
+                    <span>Marina Bay · <time datetime="2024">2024</time></span>
+                    <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>
+                </span>
+            </span>
+        </a>
+        <a class="photograph" href="img/photography/los-angeles.full.webp" data-city="los-angeles"
+            data-map-order="1" data-x="197.9" data-y="153.05"
+            aria-label="View photograph of Los Angeles, California, USA, 2023">
+            <span class="leader" aria-hidden="true"></span>
+            <span class="print">
+                <img src="img/photography/los-angeles.webp" alt="Downtown Los Angeles framed by snow-capped mountains and palm trees" style="object-position: 50% 55%; --ratio: 4 / 3" draggable="false">
+                <span class="caption">
+                    <strong>Los Angeles</strong>
+                    <span>California, USA · <time datetime="2023">2023</time></span>
+                    <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>
+                </span>
+            </span>
+        </a>
+        <a class="photograph" href="img/photography/santa-barbara.full.webp" data-city="santa-barbara"
+            data-map-order="0" data-x="194.59" data-y="151.89"
+            aria-label="View photograph of Santa Barbara, California, USA, 2022">
+            <span class="leader" aria-hidden="true"></span>
+            <span class="print">
+                <img src="img/photography/santa-barbara.webp" alt="A small boat on the water below a dark mountain ridge and a coral sunset" style="object-position: 62.5% 100%; --ratio: 16 / 9" draggable="false">
+                <span class="caption">
+                    <strong>Santa Barbara</strong>
+                    <span>California, USA · <time datetime="2022">2022</time></span>
+                    <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>
+                </span>
+            </span>
+        </a>
+        <a class="photograph" href="img/photography/san-francisco.full.webp" data-city="san-francisco"
+            data-map-order="2" data-x="191.65" data-y="141.35"
+            aria-label="View photograph of San Francisco, California, USA, 2022">
+            <span class="leader" aria-hidden="true"></span>
+            <span class="print">
+                <img src="img/photography/san-francisco.webp" alt="The Transamerica Pyramid and the Bay Bridge beneath a blanket of low clouds" style="object-position: 50% 85%; --ratio: 16 / 9" draggable="false">
+                <span class="caption">
+                    <strong>San Francisco</strong>
+                    <span>California, USA · <time datetime="2022">2022</time></span>
+                    <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>
+                </span>
+            </span>
+        </a>
+        <a class="photograph" href="img/photography/palo-alto.full.webp" data-city="palo-alto"
+            data-map-order="3" data-x="191.93" data-y="142.39"
+            aria-label="View photograph of Palo Alto, California, USA, 2022">
+            <span class="leader" aria-hidden="true"></span>
+            <span class="print">
+                <img src="img/photography/palo-alto.webp" alt="Palm trees rising above sandstone arches and a red tile roof at Stanford" style="object-position: 50% 100%; --ratio: 16 / 9" draggable="false">
+                <span class="caption">
+                    <strong>Palo Alto</strong>
+                    <span>California, USA · <time datetime="2022">2022</time></span>
+                    <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>
+                </span>
+            </span>
+        </a>
+        <a class="photograph" href="img/photography/seattle.full.webp" data-city="seattle"
+            data-map-order="4" data-x="206.04" data-y="110.82"
+            aria-label="View photograph of Seattle, Washington, USA, 2022">
+            <span class="leader" aria-hidden="true"></span>
+            <span class="print">
+                <img src="img/photography/seattle.webp" alt="The Space Needle and downtown Seattle with Mount Rainier in the distance" style="object-position: 50% 90%; --ratio: 16 / 9" draggable="false">
+                <span class="caption">
+                    <strong>Seattle</strong>
+                    <span>Washington, USA · <time datetime="2022">2022</time></span>
+                    <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>
+                </span>
+            </span>
+        </a>
+        <a class="photograph" href="img/photography/denver.full.webp" data-city="denver"
+            data-map-order="5" data-x="237.74" data-y="135.19"
+            aria-label="View photograph of Denver, Colorado, USA, 2022">
+            <span class="leader" aria-hidden="true"></span>
+            <span class="print">
+                <img src="img/photography/denver.webp" alt="Snow-covered fields stretching to the horizon beyond an airplane engine" style="object-position: 50% 60%; --ratio: 4 / 3" draggable="false">
+                <span class="caption">
+                    <strong>Denver</strong>
+                    <span>Colorado, USA · <time datetime="2022">2022</time></span>
+                    <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>
+                </span>
+            </span>
+        </a>
+        <a class="photograph" href="img/photography/atlanta.full.webp" data-city="atlanta"
+            data-map-order="6" data-x="284.17" data-y="154.0"
+            aria-label="View photograph of Atlanta, Georgia, USA, 2022">
+            <span class="leader" aria-hidden="true"></span>
+            <span class="print">
+                <img src="img/photography/atlanta.webp" alt="The distant Atlanta skyline and an airplane wing under pink and gold clouds" style="object-position: 50% 50%; --ratio: 4 / 3" draggable="false">
+                <span class="caption">
+                    <strong>Atlanta</strong>
+                    <span>Georgia, USA · <time datetime="2022">2022</time></span>
+                    <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>
+                </span>
+            </span>
+        </a>
+        <a class="photograph" href="img/photography/pittsburgh.full.webp" data-city="pittsburgh"
+            data-map-order="7" data-x="300.78" data-y="133.0"
+            aria-label="View photograph of Pittsburgh, Pennsylvania, USA, 2022">
+            <span class="leader" aria-hidden="true"></span>
+            <span class="print">
+                <img src="img/photography/pittsburgh.webp" alt="Evening sunlight on the Pittsburgh skyline and a yellow bridge beyond the outfield at PNC Park" style="object-position: 50% 50%; --ratio: 16 / 9" draggable="false">
+                <span class="caption">
+                    <strong>Pittsburgh</strong>
+                    <span>Pennsylvania, USA · <time datetime="2022">2022</time></span>
+                    <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>
+                </span>
+            </span>
+        </a>
+        <a class="photograph" href="img/photography/new-york-city.full.webp" data-city="new-york-city"
+            data-map-order="8" data-x="315.92" data-y="132.15"
+            aria-label="View photograph of New York City, New York, USA, 2022">
+            <span class="leader" aria-hidden="true"></span>
+            <span class="print">
+                <img src="img/photography/new-york-city.webp" alt="A view south across Manhattan toward One World Trade Center and the harbor" style="object-position: 50% 64%; --ratio: 16 / 9" draggable="false">
+                <span class="caption">
+                    <strong>New York City</strong>
+                    <span>New York, USA · <time datetime="2022">2022</time></span>
+                    <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>
+                </span>
+            </span>
+        </a>
+        <a class="photograph" href="img/photography/brisbane.full.webp" data-city="brisbane"
+            data-map-order="9" data-x="899.17" data-y="346.21"
+            aria-label="View photograph of Brisbane, Queensland, Australia, 2019">
+            <span class="leader" aria-hidden="true"></span>
+            <span class="print">
+                <img src="img/photography/brisbane.webp" alt="A red brick church with a narrow white spire among downtown office towers" style="object-position: 50% 78%; --ratio: 4 / 3" draggable="false">
+                <span class="caption">
+                    <strong>Brisbane</strong>
+                    <span>Queensland, Australia · <time datetime="2019">2019</time></span>
+                    <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>
+                </span>
+            </span>
+        </a>
+        <a class="photograph" href="img/photography/gold-coast.full.webp" data-city="gold-coast"
+            data-map-order="10" data-x="899.63" data-y="347.89"
+            aria-label="View photograph of Gold Coast, Queensland, Australia, 2019">
+            <span class="leader" aria-hidden="true"></span>
+            <span class="print">
+                <img src="img/photography/gold-coast.webp" alt="A line of high-rise buildings along a golden beach on the Pacific coast" style="object-position: 50% 69%; --ratio: 4 / 3" draggable="false">
+                <span class="caption">
+                    <strong>Gold Coast</strong>
+                    <span>Queensland, Australia · <time datetime="2019">2019</time></span>
+                    <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>
+                </span>
+            </span>
+        </a>
+        <div class="map-tools" role="group" aria-label="Map controls">
+            <button type="button" aria-label="Zoom in" title="Zoom in" data-action="in"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></button>
+            <button type="button" aria-label="Zoom out" title="Zoom out" data-action="out"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/></svg></button>
+            <button type="button" aria-label="Reset world map" title="Reset world map" data-action="reset"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></button>
+        </div>
+        <a class="map-source" href="https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/">Natural Earth</a>
+    </section>
+    <dialog class="lightbox" aria-labelledby="photo-label">
+        <button type="button" class="close" aria-label="Close photograph" autofocus><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
+        <img alt="">
+        <div class="photo-nav">
+            <button type="button" aria-label="Previous photograph"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h17m-7-7 7 7-7 7"/></svg></button>
+            <div id="photo-label" aria-live="polite"></div>
+            <button type="button" aria-label="Next photograph"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h17m-7-7 7 7-7 7"/></svg></button>
+        </div>
+    </dialog>
+    </main>
+    <footer class="wrap">
+        <div>© Yuefan Shen <a href="mailto:yuefanshen&#64;outlook.com">yuefanshen&#64;outlook.com</a></div>
+        <a href="#top">Back to top <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h17m-7-7 7 7-7 7"/></svg></a>
+    </footer>
+</body>
+</html>

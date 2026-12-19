@@ -4,5 +4,15 @@
     "venue": "ACM SIGGRAPH Asia 2026",
     "web_link": "https://theo-wu.github.io/NeuralHairGAA/",
     "arxiv_link": "https://arxiv.org/abs/2605.17557",
-    "image": "img/HairGAA.jpg"
+    "image": "img/profile/HairGAA.webp",
+    "selected": true,
+    "topics": ["Hair", "Rendering"],
+    "comparison": {
+        "name": "Neural Hair G-Buffer AA",
+        "before": "Input",
+        "after": "Neural AA",
+        "left": "img/profile/gaa-input.jpg",
+        "right": "img/profile/gaa-result.jpg",
+        "layout": "scene"
+    }
 }

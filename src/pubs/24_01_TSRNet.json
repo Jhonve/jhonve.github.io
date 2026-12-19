@@ -1,0 +1,10 @@
+{
+    "title": "TSRNet: A Dual-Stream Network for Refining 3D Tooth Segmentation",
+    "authors": ["Hairong Jin", "Yuefan Shen", "Jianwen Lou", "Kun Zhou", "Youyi Zheng"],
+    "venue": "IEEE Transactions on Visualization and Computer Graphics 2024",
+    "paper_link": "https://doi.org/10.1109/TVCG.2024.3413345",
+    "code_link": "https://github.com/bibi547/TSRNet",
+    "image": "img/profile/TSRNet.webp",
+    "selected": false,
+    "topics": ["Geometry"]
+}

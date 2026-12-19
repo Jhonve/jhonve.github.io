@@ -1,0 +1,9 @@
+{
+    "title": "Strand-based Hairstyle Generation via Large Reconstruction and Multimodal Models",
+    "authors": ["Conghui Hao", "Tao Huang", "Yuefan Shen", "Tongtong Wang", "Zhongtian Zheng", "Kui Wu"],
+    "venue": "arXiv 2026",
+    "arxiv_link": "https://arxiv.org/abs/2608.13679",
+    "image": "img/profile/HairGen.webp",
+    "selected": false,
+    "topics": ["Hair"]
+}

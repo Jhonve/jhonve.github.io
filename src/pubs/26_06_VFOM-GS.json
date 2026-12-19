@@ -1,0 +1,10 @@
+{
+    "title": "VFOM-GS: Volumetric Fourier Opacity Maps for Relightable Gaussian Smoke Reconstruction",
+    "authors": ["Youchen Xie", "Yuefan Shen", "Kui Wu", "Chen Li", "Chenhui Li", "Changbo Wang", "Jiancong Huang"],
+    "venue": "arXiv 2026",
+    "arxiv_link": "https://arxiv.org/abs/2612.03104",
+    "web_link": "https://xieyouchen.github.io/vfom-gs/",
+    "image": "img/profile/VFOM-GS.webp",
+    "selected": false,
+    "topics": ["Rendering"]
+}

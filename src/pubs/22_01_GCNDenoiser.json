@@ -4,5 +4,7 @@
     "venue": "ACM Transactions on Graphics 2022",
     "arxiv_link": "https://arxiv.org/pdf/2108.05128.pdf",
     "code_link": "https://github.com/Jhonve/GCN-Denoiser",
-    "image": "img/GCNDenoiserTeaser.png"
+    "image": "img/profile/GCNDenoiser.webp",
+    "selected": true,
+    "topics": ["Geometry"]
 }

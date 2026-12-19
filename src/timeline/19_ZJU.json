@@ -1,7 +1,9 @@
-
 {
     "time": "2019 ~ 2024",
     "position": "Ph.D. Student",
     "org": "Zhejiang University",
-    "image": "img/timeline/ZJU_logo.png"
+    "lab": "State Key Lab of CAD&CG",
+    "lab_link": "http://www.cad.zju.edu.cn/english.html",
+    "logo": "img/timeline/zju.png",
+    "url": "https://www.zju.edu.cn/english/"
 }

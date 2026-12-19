@@ -1,6 +1,8 @@
 {
     "time": "2024 ~ Present",
-    "position": "Researcher",
+    "position": "Senior Researcher",
     "org": "LightSpeed Studios",
-    "image": "img/timeline/Tencent_logo.png"
+    "logo": "img/timeline/lightspeed-light.png",
+    "logo_dark": "img/timeline/lightspeed-dark.png",
+    "url": "https://www.lightspeed-studios.com/"
 }

@@ -1,0 +1,56 @@
+{% extends "template.html" %}
+{% block title %}Photography &amp; Footprints · Yuefan Shen{% endblock %}
+{% block description %}Photography &amp; Footprints by Yuefan Shen. Explore the world map, one photograph per city.{% endblock %}
+{% block page_assets %}
+    <link rel="stylesheet" href="css/photography.css">
+    <script defer src="js/photography.js"></script>
+{% endblock %}
+{% block content %}
+    <div class="section-head photo-head">
+        <h1>Photography &amp; Footprints</h1>
+        <div class="photo-switch" role="group" aria-label="Photography view" hidden>
+            <button type="button" data-mode="map" aria-pressed="true">{{ icon('globe') }} Map</button>
+            <button type="button" data-mode="gallery" aria-pressed="false">{{ icon('grid') }} Gallery</button>
+        </div>
+    </div>
+    <section class="album" aria-label="Photographs by city" data-mode="gallery">
+        <div class="basemap" aria-hidden="true">
+            <img src="img/photography/world.svg" alt="" draggable="false">
+            <span class="pacific">Pacific Ocean</span>
+            <span class="atlantic">Atlantic Ocean</span>
+            <span class="indian">Indian Ocean</span>
+        </div>
+        {% for photo in photos %}
+        {% set x, y = project(photo.longitude, photo.latitude) %}
+        {% set title = photo.landmark ~ ', ' ~ photo.city if photo.landmark else photo.city %}
+        <a class="photograph" href="{{ photo.original|e }}" data-city="{{ photo.slug|e }}"
+            data-map-order="{{ photo.map_order }}" data-x="{{ x }}" data-y="{{ y }}"
+            aria-label="View photograph of {{ title|e }}, {{ photo.region|e }}{% if photo.year %}, {{ photo.year }}{% endif %}">
+            <span class="leader" aria-hidden="true"></span>
+            <span class="print">
+                <img src="{{ (photo.preview or photo.original)|e }}" alt="{{ photo.alt|e }}" style="object-position: {{ photo.focus|default('50% 50%') }}{% if photo.ratio %}; --ratio: {{ photo.ratio }}{% endif %}" draggable="false">
+                <span class="caption">
+                    <strong{% if photo.landmark %} class="landmark"{% endif %}>{{ title|e }}</strong>
+                    <span>{{ photo.region|e }}{% if photo.year %} · <time datetime="{{ photo.year }}">{{ photo.year }}</time>{% endif %}</span>
+                    {{ icon('fit') }}
+                </span>
+            </span>
+        </a>
+        {% endfor %}
+        <div class="map-tools" role="group" aria-label="Map controls">
+            <button type="button" aria-label="Zoom in" title="Zoom in" data-action="in">{{ icon('plus') }}</button>
+            <button type="button" aria-label="Zoom out" title="Zoom out" data-action="out">{{ icon('minus') }}</button>
+            <button type="button" aria-label="Reset world map" title="Reset world map" data-action="reset">{{ icon('fit') }}</button>
+        </div>
+        <a class="map-source" href="https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/">Natural Earth</a>
+    </section>
+    <dialog class="lightbox" aria-labelledby="photo-label">
+        <button type="button" class="close" aria-label="Close photograph" autofocus>{{ icon('close') }}</button>
+        <img alt="">
+        <div class="photo-nav">
+            <button type="button" aria-label="Previous photograph">{{ icon('arrow') }}</button>
+            <div id="photo-label" aria-live="polite"></div>
+            <button type="button" aria-label="Next photograph">{{ icon('arrow') }}</button>
+        </div>
+    </dialog>
+{% endblock %}

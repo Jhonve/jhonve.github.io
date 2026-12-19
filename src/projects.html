@@ -1,24 +1,14 @@
 {% extends "template.html" %}
 {% block content %}
- <div class="row">
-    <div class="projs col-sm-12">
-        <h1>Personal Projects</h1>
-        <ul>
-            <li>
-                <strong>Hair Strands Rendering</strong>
-                <a href="https://github.com/jhonve/HairStrandsRendering">Project page</a>
-                <div>
-                <img src="img/projects/hairstrandsrendering.png" alt="UI demo" class="img-fluid">
-                </div>
-                This is hair strands rendering tool.
-            <li>
-                <strong>Objs Depth Rendering</strong>
-                <a href="https://github.com/jhonve/ObjsDepthRender">Project page</a>
-                <div>
-                <img src="img/projects/objsdepthrender.png" alt="Depth imgs" class="img-fluid">
-                </div>
-                This is an obj depth rendering tool.
-        </ul>
-    </div>
-</div>
+    <h1 class="project-heading">Personal Projects</h1>
+    <article class="project">
+        <a href="https://github.com/jhonve/HairStrandsRendering" aria-label="Hair Strands Rendering on GitHub">
+            <img src="img/projects/hairstrandsrendering.webp" alt="Hair strands displayed by orientation, on a 3D model, and with natural shading" width="2200" height="611">
+        </a>
+        <div>
+            <h2>Hair Strands Rendering</h2>
+            <a href="https://github.com/jhonve/HairStrandsRendering">{{ icon('github') }} View on GitHub {{ icon('external') }}</a>
+        </div>
+        <p>A tool for rendering individual hair strands and inspecting their orientation.</p>
+    </article>
 {% endblock %}

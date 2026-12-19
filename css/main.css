@@ -1,0 +1,12 @@
+/* 404 page */
+@import url("style_v2.css");
+
+#content {
+    display: grid;
+    min-height: 100vh;
+    place-content: center;
+    gap: 12px;
+    text-align: center;
+}
+#content a { color: var(--blue) }
+#content a:hover { text-decoration: underline }

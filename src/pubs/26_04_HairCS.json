@@ -1,0 +1,9 @@
+{
+    "title": "HairCS: Reconstructing Strand-Based Hair from Hair Cards",
+    "authors": ["Zixuan Lu", "Tongtong Wang", "Yuefan Shen", "Zhongtian Zheng", "Chenfanfu Jiang", "Yin Yang", "Kui Wu"],
+    "venue": "arXiv 2026",
+    "arxiv_link": "https://arxiv.org/abs/2609.16465",
+    "image": "img/profile/HairCS.webp",
+    "selected": false,
+    "topics": ["Hair"]
+}

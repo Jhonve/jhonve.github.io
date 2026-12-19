@@ -1,0 +1,14 @@
+{
+    "slug": "hangzhou",
+    "city": "Hangzhou",
+    "landmark": "Zhejiang University",
+    "year": 2024,
+    "region": "Zhejiang, China",
+    "latitude": 30.29365,
+    "longitude": 120.16142,
+    "original": "img/photography/hangzhou.full.webp",
+    "preview": "img/photography/hangzhou.webp",
+    "focus": "50% 75%",
+    "alt": "The setting sun above the trees and sports field at Zhejiang University in Hangzhou",
+    "ratio": "16 / 9"
+}

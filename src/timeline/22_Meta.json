@@ -2,5 +2,6 @@
     "time": "2022",
     "position": "Research Scientist Intern",
     "org": "Meta Reality Labs",
-    "image": "img/timeline/Meta_logo.png"
+    "logo": "img/timeline/meta.png",
+    "url": "https://about.meta.com/realitylabs/"
 }

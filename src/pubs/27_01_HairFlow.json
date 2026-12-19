@@ -1,0 +1,18 @@
+{
+    "title": "HairFlow: Modeling 3D Hair Strands with Multi-Modal Conditioned Diffusion",
+    "authors": ["Yating Wang", "Kui Wu", "Ran Yi", "Zixuan Lu", "Tongtong Wang", "Zhongtian Zheng", "Lizhuang Ma", "Yuefan Shen"],
+    "venue": "ICLR 2027",
+    "arxiv_link": "https://arxiv.org/abs/2610.17348",
+    "image": "img/profile/HairFlow.webp",
+    "selected": true,
+    "topics": ["Hair"],
+    "comparison": {
+        "name": "HairFlow",
+        "status": "Accepted",
+        "before": "Input Image",
+        "after": "3D Orientation Field",
+        "left": "img/profile/hairflow-input.jpg",
+        "right": "img/profile/hairflow-orientation.jpg",
+        "layout": "hairflow"
+    }
+}

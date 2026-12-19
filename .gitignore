@@ -1,37 +1,36 @@
-# Prerequisites
-*.d
+# Local inputs and unpublished records. The photo inbox has its own .gitignore.
+/temp/
+/src/hidepubs/
+/src/hidetimeline/
+.env
+.env.*
+!.env.example
 
-# Compiled Object files
-*.slo
-*.lo
-*.o
-*.obj
+# Python build and import tools
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
-# Precompiled Headers
-*.gch
-*.pch
+# Local site previews and archives. Keep the generated root HTML in Git.
+/_site/
+/.jekyll-cache/
+/.sass-cache/
+/site.tar.*
 
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
-
-# Executables
-*.exe
-*.out
-*.app
-
-*.DS_Store
-
-# Folders
-__pycache__
+# OS, editor and temporary files
+.DS_Store
+._*
+Thumbs.db
+.WeDrive
+.idea/
+.vscode/
+/tags
+*.swp
+*.swo
+*~
+*.tmp
+*.log

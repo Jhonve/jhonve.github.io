@@ -1,119 +1,143 @@
 {% extends "template.html" %}
 {% block content %}
-    <div class="about">
-        <img class="banner-image" src="img/banner.png">
-
-        <div class="container">
-                <img width="100%" src="img/shen.jpg"/>
-        </div>​
-
-        <p>
-        Hi! My name is Yuefan Shen and I am a senior researcher at <a href="https://www.lightspeed-studios.com/">LightSpeed Studios</a>, Tencent.
-        I obtained my Ph.D. degree from <a href="http://www.cad.zju.edu.cn/english.html">State Key Lab of CAD&CG</a>,
-        <a href="http://www.zju.edu.cn/english/">Zhejiang University</a>, advised by <a href="https://zyouyi.com/">Youyi Zheng</a>.
-        I received my B.Eng. degree in Digital Media Technology from <a href="http://www.en.sdu.edu.cn/">Shandong University</a> in 2019.
-        My research interests focus on Computer Graphics, especially on 3D geometry reconstruction/generation/processing and real-time rendering.
-        </p>
-        <p>
-        Previously, I worked closely with <a href="https://yanchaoyang.github.io/">Yanchao Yang</a>, who was a Postdoctoral Research Fellow at <a href="https://www.stanford.edu/">Stanford University</a>.
-        In 2022, I was a Research Scientist Intern at <a href="https://about.meta.com/realitylabs/">Meta Reality Labs</a>, Pittsburgh, working with <a href="https://sites.google.com/view/gjnam">Giljoo Nam</a>. 
-        <!--I also had a research internship at <a href="https://www.shlab.org.cn/">Shanghai Ai Lab</a>, cooperating with <a href="https://daibo.info/">Bo Dai</a> and <a href="https://eveneveno.github.io/lnxu/">Linning Xu</a>.-->
-        </p>
-        <p  style="color:Tomato;">
-        We are actively looking for research interns.
-        If you are interested in doing a research internship at Tencent Games, please drop me an e-mail with your CV and a short summary of your research interests.
-        </p>
-
-    </div>
-    <div class="timeline pt-2">
-        {% for entry in timeline %}
-        <div class="timeline-entry">
-            <div class="timeline-image-holder">
-            {% if "image" in entry %}
-            <img src="{{ entry.image }}" alt="{{ entry.org }}">
-            {% endif %}
+    <section class="intro" aria-labelledby="name">
+        <div class="profile">
+            <div class="identity">
+                <div class="portrait"><img src="img/profile/shen.webp" alt="Yuefan Shen" width="330" height="391"></div>
+                <h1 id="name">Yuefan Shen <span lang="zh-Hans">沈越凡</span></h1>
+                <p>Senior Researcher at <a href="https://www.lightspeed-studios.com/">LightSpeed Studios</a>, Tencent</p>
+                <p class="specialty">Graphics &amp; AI Researcher · Unreal Engine Developer</p>
             </div>
-            <div class="timeline-time">{{ entry.time }}</div>
-            <div class="timeline-org">
-            {{ entry.org }}
+            <div class="bio">
+                <p>I build datasets for 3D graphics and use them to train and evaluate neural models. My research ranges from modeling and generating 3D geometry, especially individual hair strands, to real-time neural rendering. I also develop real-time shadow and global illumination techniques for games in Unreal Engine.</p>
+                <p>I earned my Ph.D. in computer graphics at <a href="https://www.zju.edu.cn/english/">Zhejiang University</a>. During my doctoral studies, I interned at <a href="https://about.meta.com/realitylabs/">Meta Reality Labs</a>.</p>
             </div>
-            <div class="timeline-position">
-            {{ entry.position }}
+            <ul class="contacts" aria-label="Contact and profiles">
+                <li><a href="mailto:yuefanshen&#64;outlook.com" title="yuefanshen&#64;outlook.com">{{ icon('email') }}Email</a></li>
+                <li><a href="https://scholar.google.com/citations?hl=en&amp;user=YMTyCpAAAAAJ" aria-label="Google Scholar">{{ icon('scholar') }}<span><span class="google">Google </span>Scholar</span></a></li>
+                <li><a href="https://github.com/jhonve">{{ icon('github') }}GitHub</a></li>
+                <li><a href="https://www.linkedin.com/in/yuefan-shen-b33a19172/">{{ icon('linkedin') }}LinkedIn</a></li>
+                <li><a href="https://twitter.com/Jhonve_Shen" aria-label="X (Twitter)">{{ icon('x') }}</a></li>
+            </ul>
+            <p class="hiring"><span>We’re hiring research interns at Tencent Games. <a href="mailto:yuefanshen&#64;outlook.com?subject=Research%20internship%20at%20Tencent%20Games">Email your CV and research interests {{ icon('external') }}</a></span></p>
+        </div>
+
+        {% set featured = pubs|selectattr('comparison')|list %}
+        <section class="showcase" aria-labelledby="news-heading">
+            <div class="news-head">
+                <h2 id="news-heading">News</h2>
+                <div class="samples" hidden>
+                    <button type="button" class="rotation" aria-label="Pause slideshow">{{ icon('pause') }}{{ icon('play') }}</button>
+                    <button type="button" data-step="-1" aria-label="Previous project" title="Previous project">{{ icon('arrow') }}</button>
+                    <span aria-live="off" aria-atomic="true">1 / {{ featured|length }}</span>
+                    <button type="button" data-step="1" aria-label="Next project" title="Next project">{{ icon('arrow') }}</button>
+                </div>
             </div>
-            <div class="timeline-description">
-            {{ entry.description }}
+            {% for pub in featured %}
+            {% set sample = pub.comparison %}
+            <figure class="work"{% if not loop.first %} hidden{% endif %}>
+                <div class="compare {{ sample.layout }}">
+                    <div class="result before">
+                        <img src="{{ sample.left }}" alt="{{ sample.name }} · {{ sample.before }}" fetchpriority="{{ 'high' if loop.first else 'low' }}">
+                    </div>
+                    <div class="result after">
+                        <img src="{{ sample.right }}" alt="{{ sample.name }} · {{ sample.after }}" fetchpriority="{{ 'high' if loop.first else 'low' }}">
+                    </div>
+                    <span class="before-label">{{ sample.before }}</span>
+                    <span class="after-label">{{ sample.after }}</span>
+                    <input type="range" min="0" max="100" value="50" aria-label="Compare {{ sample.before }} and {{ sample.after }} for {{ sample.name }}" hidden>
+                    <span class="handle" aria-hidden="true" hidden>{{ icon('drag') }}</span>
+                </div>
+                <figcaption>
+                    <a href="{{ pub.web_link or pub.paper_link or pub.arxiv_link }}">{{ sample.name }} {{ icon('external') }}</a>
+                    <span class="venue">{{ pub.venue.split(' (')[0].replace('ACM ', '') }}{% if sample.status %} · {{ sample.status }}{% endif %}</span>
+                </figcaption>
+            </figure>
+            {% endfor %}
+        </section>
+    </section>
+
+    <section id="publications" aria-labelledby="papers-heading">
+        <div class="section-head">
+            <h2 id="papers-heading">Publications</h2>
+            <div class="controls" hidden>
+                <div class="filters" role="group" aria-label="Filter by research area">
+                    {% for topic in ['Selected', 'All', 'Hair', 'Rendering', 'Geometry', 'Body'] %}
+                    <button type="button" aria-pressed="{{ 'true' if loop.first else 'false' }}" data-topic="{{ topic }}">{{ topic }}</button>
+                    {% endfor %}
+                </div>
+                <div class="view" role="group" aria-label="Publication layout">
+                    <button type="button" aria-pressed="true" data-view="grid" aria-label="Grid view" title="Grid view">{{ icon('grid') }}</button>
+                    <button type="button" aria-pressed="false" data-view="list" aria-label="List view" title="List view">{{ icon('list') }}</button>
+                </div>
             </div>
         </div>
-        {% endfor %}
-    </div>
-    <div class="pt-4">
-        <h2>Selected Publications</h2>
-        <div id="pubs">
+        <p class="sr-only" id="result-count" role="status"></p>
+        <div id="pubs" class="papers" data-view="grid">
             {% for pub in pubs %}
-            <div class="pub row pt-3 pb-3">
-                <div class="col-sm-2 pub-preview">
-                    {% if "image" in pub %}
-                    <img src="{{ pub.image }}" alt="{{ pub.title }}">
+            {% set link = pub.web_link or pub.paper_link or pub.arxiv_link or pub.code_link %}
+            <article class="paper" data-topics="{{ pub.topics|join(' ') }}" data-selected="{{ pub.selected|lower }}">
+                <div class="preview">
+                    <a href="{{ link }}" tabindex="-1" aria-hidden="true">
+                        <img src="{{ pub.image }}" alt="" loading="lazy">
+                        {% if pub.animation and pub.animation.endswith('.mp4') %}
+                        <video hidden muted playsinline loop preload="none"></video>
+                        {% endif %}
+                    </a>
+                    {% if pub.animation %}
+                    <button type="button" class="play" hidden data-src="{{ pub.animation }}" aria-pressed="false" aria-label="Play preview of {{ pub.title|e }}" title="Play preview">{{ icon('play') }}{{ icon('stop') }}</button>
+                    <noscript><a class="play" href="{{ pub.animation }}" aria-label="Animated preview">{{ icon('play') }}</a></noscript>
                     {% endif %}
                 </div>
-                <div class="col">
-                    <h4>{{ pub.title }}</h4>
-                    <div class="pub-authors">
-                        {% for author in pub.authors %}
-                        {{ autolink(author) }}{{ ", " if not loop.last else "" }}
+                <div class="paper-info">
+                    <p class="venue">{{ pub.venue.replace(' (ACM Transactions on Graphics)', ' · TOG').replace('IEEE Transactions on Visualization and Computer Graphics', 'IEEE TVCG') }}{% if pub.award == 'Oral' %}<span>Oral</span>{% endif %}</p>
+                    <h3><a href="{{ link }}">{{ pub.title }}</a></h3>
+                    <p class="authors">{% for author in pub.authors %}{{ autolink(author) }}{{ ", " if not loop.last }}{% endfor %}</p>
+                    {% if pub.award and pub.award != 'Oral' %}
+                    <p class="award">{{ pub.award }}</p>
+                    {% endif %}
+                    {% if pub.abstract %}
+                    <p>{{ pub.abstract }}</p>
+                    {% endif %}
+                    <div class="resources">
+                        {% for key, label in [('web_link','Project'), ('paper_link','Paper'), ('arxiv_link','arXiv'), ('code_link','Code'), ('video_link','Video')] %}
+                        {% if pub[key] %}
+                        <a href="{{ pub[key] }}">{{ label }} {{ icon('external') }}</a>
+                        {% endif %}
                         {% endfor %}
                     </div>
-                    <div class="pub-venue pb-1">
-                        <small>
-                        {{ pub.venue }}
-                        <span class="pub-award"> {{ pub.award }} </span>
-                        </small>
-                    </div>
-                    <div class="pub-links">
-                    {% if "web_link" in pub %}
-                    <a href="{{ pub.web_link }}">Website</a>
-                    {% endif %}
-                    {% if "arxiv_link" in pub %}
-                    <a href="{{ pub.arxiv_link }}">arXiv</a>
-                    {% endif %}
-                    {% if "paper_link" in pub %}
-                    <a href="{{ pub.paper_link }}">Paper</a>
-                    {% endif %}
-                    {% if "video_link" in pub %}
-                    <a href="{{ pub.video_link }}">Video</a>
-                    {% endif %}
-                    {% if "code_link" in pub %}
-                    <a href="{{ pub.code_link }}">Code</a>
-                    {% endif %}
-                    </div>
-                    <div class="pub-description pt-1">
-                        {% if "abstract" in pub %}
-                        <p class="pub-abstract">
-                        {{ pub.abstract }}
-                        </p>
-                        {% endif %}
-                    </div>
                 </div>
-            </div>
+            </article>
             {% endfor %}
-            <small>
-            * = Equal contribution
-            </small>
         </div>
-    </div>
-    <br>
-    <div class="coursework pt-2">
-        <h2>Selected Awards</h2>
-        Style3D Graduate Fellowship 2023
-        <br>
-        National Scholarship 2022
-    </div>
-    <br>
-    <div class="coursework pt-2">
-        <h2>Misc</h2>
-        My Chinese name is 沈越凡.
-    </div>
-    <div class="pt-2">
-        <small>The website template was originally borrowed from </small> <a href="https://github.com/sxyu/sxyu.github.io"><small>Alex Yu</small></a><small>.</small>
-    </div>
+        <p class="note">* Equal contribution</p>
+    </section>
+    <section class="background" aria-label="Background">
+        <div>
+            <h2>Experience &amp; Education</h2>
+            <dl class="experience">
+                {% for entry in timeline %}
+                <div>
+                    <dt>
+                        <img src="{{ entry.logo }}"{% if entry.logo_dark %} class="logo-light"{% endif %} width="42" height="42" alt="" loading="lazy">
+                        {% if entry.logo_dark %}
+                        <img src="{{ entry.logo_dark }}" class="logo-dark" width="42" height="42" alt="" loading="lazy">
+                        {% endif %}
+                        <a href="{{ entry.url }}">{{ entry.org }}</a>
+                    </dt>
+                    <dd>{{ entry.position }}{% if entry.lab %}, <a href="{{ entry.lab_link }}">{{ entry.lab }}</a>{% endif %}</dd>
+                    <dd class="period">{{ entry.time.replace(' ~ ', ' – ') }}</dd>
+                </div>
+                {% endfor %}
+            </dl>
+            <p>I collaborated with <a href="https://yanchaoyang.github.io/">Yanchao Yang</a> while he was a postdoctoral fellow at <a href="https://www.stanford.edu/">Stanford</a>. At Meta, I worked with <a href="https://sites.google.com/view/gjnam">Giljoo Nam</a>.</p>
+        </div>
+        <div>
+            <h2>Selected Awards</h2>
+            <dl>
+                <div><dt>2023</dt><dd>Style3D Graduate Fellowship</dd></div>
+                <div><dt>2022</dt><dd>National Scholarship</dd></div>
+            </dl>
+        </div>
+    </section>
 {% endblock %}

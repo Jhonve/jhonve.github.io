@@ -2,6 +2,7 @@ from jinja2 import Template, Environment, FileSystemLoader
 import os
 import os.path as osp
 import json
+from world import project
 dir_path = osp.dirname(os.path.realpath(__file__))
 
 class Site:
@@ -30,11 +31,16 @@ class Site:
             if config.get('reversed', False):
                 files = reversed(files)
             for json_name in files:
-                if json_name == '_config.json':
-                    continue;
+                if json_name == '_config.json' or not json_name.endswith('.json'):
+                    continue
                 with open(osp.join(dir_path, json_req, json_name), 'r') as f:
                     j = json.load(f)
                     lst.append(j)
+            if json_req == "photos":
+                # Map placement depends on insertion order. Keep it stable as the gallery changes.
+                for order, photo in enumerate(lst):
+                    photo["map_order"] = order
+                lst.sort(key=lambda photo: photo.get("year") or 0, reverse=True)
             all_jsonlist[json_req] = lst
 
         def autolink(name):
@@ -46,13 +52,13 @@ class Site:
             else:
                 return name
 
+        env = Environment(loader=FileSystemLoader(dir_path), trim_blocks=True,
+                          lstrip_blocks=True, keep_trailing_newline=True)
         for (path, page_id), json_reqs in zip(self.nav, self.req_jsonlist):
             print("Building", path)
-            with open(os.path.join(dir_path, path), 'r') as f:
-                template = Environment(loader=FileSystemLoader(dir_path)).from_string(f.read())
-
+            template = env.get_template(path)
             render_html = template.render(navigation = self.nav, active_page = page_id,
-                                          autolink = autolink,
+                                          autolink = autolink, project=project,
                                           **all_jsonlist)
             with open(os.path.join(dir_path, '../' + path), 'w') as f:
                 f.write(render_html)
